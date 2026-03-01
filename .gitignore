@@ -1,0 +1,100 @@
+# Git Ignore File for MiniMind NPC Project
+# 适用于：在另一台电脑开发，需要数据和模型
+
+# ============================================
+# 1. 大模型权重文件 (>100MB，GitHub会拒绝)
+# ============================================
+# 原始模型权重（3GB+）
+models/npc_merged_model/model.safetensors
+models/npc_merged_model/*.bin
+models/npc_merged_model/*.pt
+models/npc_merged_model/*.pth
+
+# GGUF格式模型（1-3GB）
+models/gguf/*.gguf
+
+# 模型压缩包
+models/*.zip
+models/*.tar.gz
+*.zip
+
+# ============================================
+# 2. 二进制可执行文件 (可从源码编译或下载)
+# ============================================
+llama_cpp/*.exe
+llama_cpp/*.dll
+llama_cpp/*.so
+llama_cpp/*.dylib
+
+# ============================================
+# 3. Python 缓存和虚拟环境
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ============================================
+# 4. 日志和临时文件
+# ============================================
+*.log
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# ============================================
+# 5. IDE 配置
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ============================================
+# 6. 敏感信息 (如果有)
+# ============================================
+.env
+.env.local
+*.key
+*.pem
+secrets.json
+config.local.json
+
+# ============================================
+# 7. 输出文件
+# ============================================
+outputs/
+results/
+checkpoints/
+logs/
+
+# ============================================
+# ✅ 以下文件会正常上传：
+# ============================================
+# - 所有Python脚本 (*.py)
+# - 所有Jupyter笔记本 (*.ipynb)
+# - 所有Markdown文档 (*.md)
+# - 数据集文件 (npc_dataset_*.json)
+# - 模型配置文件 (models/npc_merged_model/*.json)
+# - Ollama配置文件 (ollama/Modelfile)

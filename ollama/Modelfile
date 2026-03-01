@@ -1,0 +1,33 @@
+# NPC AI 导演系统 - Ollama 模型配置
+
+# 基础模型（转换后的 GGUF 文件）
+FROM ../models/gguf/npc-ai-model-q4_k_m.gguf
+
+# 模型名称和模板
+TEMPLATE """{{ if .System }}<|im_start|>system
+{{ .System }}<|im_end|>
+{{ end }}{{ if .Prompt }}<|im_start|>user
+{{ .Prompt }}<|im_end|>
+{{ end }}<|im_start|>assistant
+"""
+
+# 停止词
+PARAMETER stop "<|im_end|>"
+PARAMETER stop "<|im_start|>"
+
+# 模型参数
+PARAMETER temperature 1.0
+PARAMETER top_p 0.9
+PARAMETER num_ctx 512
+
+# 系统提示词
+SYSTEM """你是游戏NPC角色。根据角色人设自然回应玩家。
+
+重要规则：
+1. 只有当需要使用道具/技能时，才输出 Tool 调用
+2. 普通对话不需要 Tool 调用
+3. 保持角色性格和语言风格
+
+回复格式：
+对话：[角色说的话]
+Tool调用（可选）：[{"tool": "道具名", "params": {}}]"""
