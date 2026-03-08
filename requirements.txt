@@ -1,0 +1,16 @@
+# NPC AI导演系统依赖
+
+# HTTP请求
+requests>=2.31.0
+
+# YAML解析
+pyyaml>=6.0.1
+
+# 数据类（Python 3.7+已内置，无需安装）
+# dataclasses>=0.6; python_version<"3.7"
+
+# 可选：用于更复杂的JSON Schema验证
+# jsonschema>=4.0.0
+
+# 可选：用于异步支持
+# aiohttp>=3.8.0

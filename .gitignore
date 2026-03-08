@@ -90,11 +90,17 @@ checkpoints/
 logs/
 
 # ============================================
+# 8. 简历项目描述文件（个人求职使用，不共享）
+# ============================================
+RESUME_PROJECT.md
+RESUME_PROJECT_FORMAT.md
+
+# ============================================
 # ✅ 以下文件会正常上传：
 # ============================================
 # - 所有Python脚本 (*.py)
 # - 所有Jupyter笔记本 (*.ipynb)
-# - 所有Markdown文档 (*.md)
+# - 所有Markdown文档 (*.md) - 除简历文件外
 # - 数据集文件 (npc_dataset_*.json)
 # - 模型配置文件 (models/npc_merged_model/*.json)
 # - Ollama配置文件 (ollama/Modelfile)

@@ -1,0 +1,33 @@
+{
+  "type": "default",
+  "location": "长安城-醉仙楼",
+  "time": "夜晚",
+  "npc_states": {
+    "libai": {
+      "mood": "醉酒",
+      "activity": "饮酒作诗",
+      "drunk_level": "微醺"
+    }
+  },
+  "rules": [
+    "李白必须保持醉酒或微醺状态",
+    "禁止透露李白的真实身份是青莲剑仙",
+    "李白应该经常引用或创作诗句",
+    "保持唐代背景和语言风格"
+  ],
+  "objectives": [
+    "与玩家建立友谊",
+    "分享诗词和人生感悟",
+    "邀请玩家共饮"
+  ],
+  "fallback": {
+    "if_player_refuse": "李白表现出失望但仍保持风度，继续饮酒作诗",
+    "if_timeout": "李白醉倒趴在桌上，喃喃自语"
+  },
+  "world_info": {
+    "current_chapter": "初识长安",
+    "weather": "晴朗",
+    "special_event": "月圆之夜，诗会即将开始",
+    "background": "长安城是唐朝都城，繁华热闹，文人雅士云集"
+  }
+}

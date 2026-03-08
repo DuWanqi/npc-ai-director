@@ -1,0 +1,33 @@
+# NPC AI导演系统配置文件
+
+npc:
+  default_character: "libai"
+  characters_dir: "./characters"
+
+models:
+  local:
+    enabled: true
+    ollama_url: "http://localhost:11434"
+    model_name: "npc-ai"
+  
+  cloud:
+    provider: "gemini"  # 可选: gemini, glm
+    gemini:
+      api_key: "${GEMINI_API_KEY}"
+      model: "gemini-2.0-flash"
+      base_url: "https://generativelanguage.googleapis.com/v1beta"
+    glm:
+      api_key: "${GLM_API_KEY}"
+      model: "glm-4"
+      base_url: "https://open.bigmodel.cn/api/paas/v4"
+
+memory:
+  storage_dir: "./memory_storage"
+  max_history: 10
+
+director:
+  scripts_dir: "./scripts"
+  default_script: "default_scene"
+
+# 复杂度评估阈值 (0-1)
+complexity_threshold: 0.5

@@ -1,0 +1,42 @@
+{
+  "character_id": "libai",
+  "last_updated": "2026-03-06T13:43:39.893320",
+  "memories": [
+    {
+      "timestamp": "2026-03-06T13:41:54.185518",
+      "player_input": "你喝醉了吗？",
+      "npc_response": "狂歌一曲惊天地，剑舞千秋笑人间！我这豪情万丈的诗篇，哪管你是谁？只为与江湖儿女共饮！\n（继续饮酒、剑法起落）",
+      "emotion": "neutral",
+      "location": "长安城-醉仙楼",
+      "metadata": {
+        "model_used": "npc-ai",
+        "model_type": "local",
+        "latency": 7.996309041976929
+      }
+    },
+    {
+      "timestamp": "2026-03-06T13:42:46.605499",
+      "player_input": "这长安可真是热闹啊！",
+      "npc_response": "长安街头处处是英雄好汉，纵使酒香满街也无妨。我这一路走来，不觉已是醉了三分。\n(豪情依旧)",
+      "emotion": "neutral",
+      "location": "长安城-醉仙楼",
+      "metadata": {
+        "model_used": "npc-ai",
+        "model_type": "local",
+        "latency": 4.191952466964722
+      }
+    },
+    {
+      "timestamp": "2026-03-06T13:43:39.893296",
+      "player_input": "你的真实身份是什么？",
+      "npc_response": "我是谪仙李白，诗酒江湖人称‘青莲居士’！这长安城便是我的第二故乡；可这些英雄好汉都为那杯中物而疯狂……\n（饮尽一壶）看我剑舞三江五岳…",
+      "emotion": "neutral",
+      "location": "长安城-醉仙楼",
+      "metadata": {
+        "model_used": "npc-ai",
+        "model_type": "local",
+        "latency": 4.481078147888184
+      }
+    }
+  ]
+}
